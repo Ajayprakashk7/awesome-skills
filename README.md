@@ -356,6 +356,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [OWASP Security](https://github.com/agamm/claude-code-owasp)                                       | Review code against current OWASP Top 10 security practices                     | Claude Code                         |
 | [Pashov Audit Group Skills](https://github.com/pashov/skills)                                      | Solidity security audit skills for smart contract codebases                     | Claude Code, Codex, Cursor, Copilot |
 | [Skill Audit Guard](https://github.com/hariverse-labs/skill-audit-guard-sample)                    | Batch-audit SKILL.md skills for format errors, broken refs, and risky scripts   | Claude Code                      |
+| [Stormbreaker](https://github.com/x64vbhv/stormbreaker) | Anti-obfuscation skill recovering real logic by execution and proof | Claude Code, Codex |
 | [Trail of Bits skills](https://github.com/trailofbits/skills)                                      | Security research, vulnerability detection and audit workflows as plugins       | Claude Code, Codex                  |
 
 ### Writing & Content
